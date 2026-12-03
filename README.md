@@ -6,10 +6,14 @@ A small Django REST API for creating accounts and moving integer-paise balances 
 
 ```bash
 python -m venv venv
-venv\Scripts\activate
+# Windows (CMD/PowerShell):  venv\Scripts\activate
+# Windows (Git Bash):        source venv/Scripts/activate
+# Mac/Linux:                 source venv/bin/activate
 pip install -r requirements.txt
 python manage.py migrate
 ```
+
+Make sure the venv is activated (you should see (venv) in the prompt) before running pip install, otherwise packages install globally.
 
 ## Run
 
